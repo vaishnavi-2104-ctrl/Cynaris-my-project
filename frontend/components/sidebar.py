@@ -86,7 +86,7 @@ def render_sidebar() -> dict:
         st.markdown("### 📍 Navigation")
         page = st.radio(
             "Go to",
-            options=["💬 Chat", "🧠 Memory", "🎯 Career Guidance", "⚙️ Settings"],
+            options=["💬 Chat", "🧠 Memory", "🎯 Career Guidance", "🛒 ShopSmart Classifier", "⚙️ Settings"],
             key="nav_page",
             label_visibility="collapsed",
         )

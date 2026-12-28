@@ -18,6 +18,7 @@ from database.database import init_db
 from ai_engine.ollama_client import OllamaClient
 from backend.core.middleware import LoggingMiddleware
 from backend.api.routes import chat, models, memory, career, settings as settings_routes, tools
+from shopsmart.routes import router as classifier_router
 
 # ------------------------------------------------------------------ #
 #  Logging
@@ -63,6 +64,7 @@ app.include_router(memory.router, tags=["Memory"])
 app.include_router(career.router, tags=["Career Guidance"])
 app.include_router(settings_routes.router, tags=["Settings"])
 app.include_router(tools.router, tags=["Tools"])
+app.include_router(classifier_router)
 
 
 # ------------------------------------------------------------------ #

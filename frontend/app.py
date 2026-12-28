@@ -17,6 +17,7 @@ from frontend.components.chat_ui import render_chat
 from frontend.components.memory_panel import render_memory_panel
 from frontend.components.career_panel import render_career_panel
 from frontend.components.settings_panel import render_settings_panel
+from shopsmart.streamlit_page import render_classifier_page
 
 # ------------------------------------------------------------------ #
 #  Page Config
@@ -64,3 +65,6 @@ elif page == "🎯 Career Guidance":
 
 elif page == "⚙️ Settings":
     render_settings_panel()
+
+elif page == "🛒 ShopSmart Classifier":
+    render_classifier_page()

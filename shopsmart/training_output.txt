@@ -1,0 +1,53 @@
+=== DATASET GENERATION ===
+Dataset saved: C:\Users\Vaishnavi RV\OneDrive\Desktop\My project cynaris\local-ai-assistant\shopsmart\data\products.csv
+Total products: 500
+  Electronics: 50
+  Clothing: 50
+  Home & Kitchen: 50
+  Books: 50
+  Sports & Outdoors: 50
+  Beauty & Personal Care: 50
+  Toys & Games: 50
+  Automotive: 50
+  Garden & Outdoor: 50
+  Health & Wellness: 50
+
+=== MODEL TRAINING ===
+Loading dataset...
+  Total samples: 500
+  Categories: 10
+  Train: 400 | Test: 100
+
+Training classifier (TF-IDF + LinearSVC)...
+
+5-Fold Cross-Validation: 0.7580 (75.80%)
+
+==================================================
+  Accuracy: 0.7200 (72.00%)
+==================================================
+                        precision    recall  f1-score   support
+
+            Automotive       0.71      0.50      0.59        10
+Beauty & Personal Care       0.55      0.60      0.57        10
+                 Books       0.90      0.90      0.90        10
+              Clothing       0.82      0.90      0.86        10
+           Electronics       0.59      1.00      0.74        10
+      Garden & Outdoor       1.00      1.00      1.00        10
+     Health & Wellness       0.70      0.70      0.70        10
+        Home & Kitchen       0.64      0.70      0.67        10
+     Sports & Outdoors       0.62      0.50      0.56        10
+          Toys & Games       0.80      0.40      0.53        10
+
+              accuracy                           0.72       100
+             macro avg       0.73      0.72      0.71       100
+          weighted avg       0.73      0.72      0.71       100
+
+Model saved: C:\Users\Vaishnavi RV\OneDrive\Desktop\My project cynaris\local-ai-assistant\shopsmart\model\classifier.pkl
+Metrics saved: C:\Users\Vaishnavi RV\OneDrive\Desktop\My project cynaris\local-ai-assistant\shopsmart\model\metrics.json
+
+--- Quick Prediction Test ---
+  'Wireless Bluetooth Speaker' -> Electronics (72.8%)
+  'Running Shoes Men' -> Clothing (80.9%)
+  'Python Cookbook' -> Books (81.6%)
+  'Face Cream SPF' -> Beauty & Personal Care (86.9%)
+  'LEGO Star Wars Set' -> Toys & Games (82.6%)

@@ -1,0 +1,225 @@
+{
+  "accuracy": 0.758,
+  "accuracy_pct": 75.8,
+  "test_accuracy": 0.72,
+  "cv_scores": [
+    0.74,
+    0.78,
+    0.71,
+    0.75,
+    0.81
+  ],
+  "total_samples": 500,
+  "train_samples": 400,
+  "test_samples": 100,
+  "num_categories": 10,
+  "categories": [
+    "Automotive",
+    "Beauty & Personal Care",
+    "Books",
+    "Clothing",
+    "Electronics",
+    "Garden & Outdoor",
+    "Health & Wellness",
+    "Home & Kitchen",
+    "Sports & Outdoors",
+    "Toys & Games"
+  ],
+  "confusion_matrix": [
+    [
+      5,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      0,
+      1,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      9,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      7,
+      1,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      7,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      2,
+      0,
+      0,
+      1,
+      5,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      4
+    ]
+  ],
+  "classification_report": {
+    "Automotive": {
+      "precision": 0.7142857142857143,
+      "recall": 0.5,
+      "f1-score": 0.5882352941176471,
+      "support": 10.0
+    },
+    "Beauty & Personal Care": {
+      "precision": 0.5454545454545454,
+      "recall": 0.6,
+      "f1-score": 0.5714285714285714,
+      "support": 10.0
+    },
+    "Books": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1-score": 0.9,
+      "support": 10.0
+    },
+    "Clothing": {
+      "precision": 0.8181818181818182,
+      "recall": 0.9,
+      "f1-score": 0.8571428571428571,
+      "support": 10.0
+    },
+    "Electronics": {
+      "precision": 0.5882352941176471,
+      "recall": 1.0,
+      "f1-score": 0.7407407407407407,
+      "support": 10.0
+    },
+    "Garden & Outdoor": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "Health & Wellness": {
+      "precision": 0.7,
+      "recall": 0.7,
+      "f1-score": 0.7,
+      "support": 10.0
+    },
+    "Home & Kitchen": {
+      "precision": 0.6363636363636364,
+      "recall": 0.7,
+      "f1-score": 0.6666666666666666,
+      "support": 10.0
+    },
+    "Sports & Outdoors": {
+      "precision": 0.625,
+      "recall": 0.5,
+      "f1-score": 0.5555555555555556,
+      "support": 10.0
+    },
+    "Toys & Games": {
+      "precision": 0.8,
+      "recall": 0.4,
+      "f1-score": 0.5333333333333333,
+      "support": 10.0
+    },
+    "accuracy": 0.72,
+    "macro avg": {
+      "precision": 0.7327521008403362,
+      "recall": 0.7200000000000001,
+      "f1-score": 0.7113103018985372,
+      "support": 100.0
+    },
+    "weighted avg": {
+      "precision": 0.7327521008403362,
+      "recall": 0.72,
+      "f1-score": 0.7113103018985371,
+      "support": 100.0
+    }
+  }
+}
